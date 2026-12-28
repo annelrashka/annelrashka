@@ -11,7 +11,7 @@
 
 I'm a full-stack engineer with 2+ years of experience building enterprise systems in Java, Spring Boot, React and Next.js. I worked on FERIZY, Indonesia's national ferry ticketing platform, and published reusable Java libraries to Maven Central.
 
-I'm now studying for a Master of Information Management at Chaoyang University of Technology in Taiwan, on scholarship.
+I'm now studying for a Master of Information Management at Chaoyang University of Technology in Taiwan.
 
 ## What I'm working on
 
