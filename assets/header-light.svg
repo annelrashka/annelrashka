@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
   <title id="title">Annel Rashka Perdana</title>
-  <desc id="desc">Full-stack developer in Bandung, Indonesia, working with Spring Boot, NestJS and Next.js</desc>
+  <desc id="desc">Full-stack engineer in Taichung, Taiwan, working with Java, Spring Boot, React and Next.js</desc>
   <rect x="1" y="1" width="1198" height="278" rx="16" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="2"/>
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
     <text x="56" y="122" font-size="54" font-weight="700" letter-spacing="-1" fill="#1f2328">Annel Rashka Perdana</text>
-    <text x="58" y="170" font-size="27" fill="#59636e">Full-stack developer in Bandung, Indonesia</text>
-    <text x="58" y="214" font-size="22" font-weight="600" fill="#0969da">Spring Boot, NestJS, Next.js</text>
+    <text x="58" y="170" font-size="27" fill="#59636e">Full-stack engineer in Taichung, Taiwan</text>
+    <text x="58" y="214" font-size="22" font-weight="600" fill="#0969da">Java, Spring Boot, React, Next.js</text>
   </g>
   <g fill="none" stroke="#afb8c1" stroke-width="2.5">
     <path d="M800 140H880M932 124L1010 78M936 140H1010M932 156L1010 202M1062 78L1112 128M1062 140H1104M1062 202L1112 152"/>
