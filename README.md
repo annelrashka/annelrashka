@@ -41,49 +41,6 @@ I'm also interested in financial technology, system integration and applied mach
 1. 🎉 Merged PR [#5](https://github.com/AFINION/afinion-be/pull/5) in [AFINION/afinion-be](https://github.com/AFINION/afinion-be)
 <!--END_SECTION:activity-->
 
-<details>
-<summary><strong>Coding stats</strong></summary>
-
-<br />
-
-<!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-52%20hrs-blue?style=flat)
-
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-935.54%20thousand%20lines%20of%20code-blue?style=flat)
-
-**I'm an Early 🐤** 
-
-```text
-🌞 Morning                188 commits         ███████░░░░░░░░░░░░░░░░░░   28.79 % 
-🌆 Daytime                185 commits         ███████░░░░░░░░░░░░░░░░░░   28.33 % 
-🌃 Evening                156 commits         ██████░░░░░░░░░░░░░░░░░░░   23.89 % 
-🌙 Night                  124 commits         █████░░░░░░░░░░░░░░░░░░░░   18.99 % 
-```
-
-
-
- Last Updated on 01/11/2026 05:57:00 UTC
-<!--END_SECTION:waka-->
-
-**All-time languages**
-
-<!--START_SECTION:waka-simple-->
-
-```text
-From: 01 May 2026 - To: 16 September 2026
-
-Total Time: 50 hrs 10 mins
-
-TypeScript    15 hrs 16 mins  ⣿⣿⣿⣿⣿⣿⣿⣶⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   30.44 %
-Markdown      6 hrs 58 mins   ⣿⣿⣿⣦⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   13.91 %
-Java          5 hrs 50 mins   ⣿⣿⣷⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   11.64 %
-Other         4 hrs 46 mins   ⣿⣿⣤⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   09.51 %
-```
-
-<!--END_SECTION:waka-simple-->
-
-</details>
-
 ---
 
 Open to conversations about backend engineering, full-stack development and reliable software systems.
