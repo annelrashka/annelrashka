@@ -1,112 +1,56 @@
-<p align="center">
-  <a href="https://github.com/annelrashka/annelrashka/actions/workflows/update-gh-activity.yml">
-    <img src="https://github.com/annelrashka/annelrashka/actions/workflows/update-gh-activity.yml/badge.svg" alt="Recent activity workflow" />
-  </a>
-  <a href="https://github.com/annelrashka/annelrashka/actions/workflows/update-timestats.yml">
-    <img src="https://github.com/annelrashka/annelrashka/actions/workflows/update-timestats.yml/badge.svg" alt="WakaTime statistics workflow" />
-  </a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
+  <img src="assets/header-light.svg" alt="Annel Rashka Perdana, full-stack developer in Bandung, Indonesia" width="100%" />
+</picture>
+
+<p>
+  <a href="https://www.linkedin.com/in/annelrashkaperdana/"><img src="https://img.shields.io/badge/LinkedIn-Annel_Rashka-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:annelrashkaperdana@gmail.com"><img src="https://img.shields.io/badge/Email-Let's_talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-<p align="center">
-  <img src="https://socialify.git.ci/annelrashka/annelrashka/image?font=Source%20Code%20Pro&forks=1&issues=1&language=1&name=1&owner=1&pattern=Plus&pulls=1&stargazers=1&theme=Dark" alt="Annel Rashka Perdana" width="700" height="300" />
-</p>
+I'm a full-stack developer at **PT Swamedia Informatika**, with a background in Information Systems and Technology from Institut Teknologi Bandung. I build maintainable backend services, with a focus on authentication, role-based access control and transaction-oriented systems.
 
-<p align="center">
-  <a href="https://annelrashka.com">
-    <img src="https://img.shields.io/badge/Portfolio-annelrashka.com-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/annelrashkaperdana/">
-    <img src="https://img.shields.io/badge/LinkedIn-Annel_Rashka-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:annelrashkaperdana@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Let's_talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+## What I'm working on
 
-[![Annel's activity graph](https://github-readme-activity-graph.vercel.app/graph?username=annelrashka&theme=github-dark-dimmed&custom_title=Annel%20Rashka%27s%20Activity%20Graph&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+- **FERIZY**: full-stack development with Spring Boot microservices and Next.js
+- **AFINION**: backend contributions to an AI-powered personal finance product, using NestJS, PostgreSQL and CI automation
 
-```yaml
-name: Annel Rashka Perdana
-located_in: Bandung, Indonesia
-job: Full-Stack Developer
-education: ["Information Systems and Technology, Institut Teknologi Bandung"]
-company: PT Swamedia Informatika
+I'm also interested in financial technology, system integration and applied machine learning.
 
-current_work:
-  - ["Full-Stack Developer", "FERIZY", "Spring Boot Microservices and Next.js"]
-  - ["Backend Contributor", "AFINION", "NestJS, PostgreSQL, and CI Automation"]
+## Selected work
 
-fields_of_interest:
-  - Microservice Architecture
-  - Authentication and Authorization
-  - Financial Technology
-  - System Integration
-  - Applied Machine Learning
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [**Nautica Procure**](https://github.com/annelrashka/mock-procurement-system)<br />[Live demo](https://mock-procurement-system.vercel.app) | A marine procurement showcase that takes a request from vessel submission through department signatures to logistics review. | Next.js, TypeScript, Tailwind CSS |
+| [**Engagement Detection**](https://github.com/annelrashka/Engagement-detection) | A MobileViT-based image classifier for student engagement, with preprocessing, training and evaluation workflows. | Python, PyTorch, timm, scikit-learn |
+| [**Cryptography Web App**](https://github.com/annelrashka/assignment1Cryptograph) | Vigenère, Extended Vigenère, Playfair, Product Cipher and modified RC4, implemented behind a web interface. | React, Express.js, Node.js |
+| [**Investment Calculator**](https://github.com/annelrashka/Investment_Calculator)<br />[Live demo](https://investment-calculator-chi.vercel.app) | An interactive projection tool for compound investments. | React, JavaScript, CSS |
 
-technical_background:
-  - Java and Spring Boot
-  - TypeScript, NestJS, and Next.js
-  - React and modern web applications
-  - PostgreSQL, Oracle, and Prisma
-  - REST APIs and distributed systems
+## Tech stack
 
-currently_focused_on:
-  - Building maintainable backend services
-  - Designing reliable authentication and RBAC flows
-  - Improving transaction-oriented systems
-```
+| Area | Tools |
+| --- | --- |
+| **Backend** | <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" /> <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS" /> |
+| **Frontend** | <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /> |
+| **Data** | <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle" /> <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" /> |
+| **Also** | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" /> |
 
-## ⚡ Recent activity
+## Recent activity
 
 <!--START_SECTION:activity-->
 1. 🎉 Merged PR [#5](https://github.com/AFINION/afinion-be/pull/5) in [AFINION/afinion-be](https://github.com/AFINION/afinion-be)
 <!--END_SECTION:activity-->
 
-## Selected work
+<details>
+<summary><strong>Coding stats</strong></summary>
 
-| Project | Description | Stack |
-| --- | --- | --- |
-| [AFINION Backend](https://github.com/AFINION/afinion-be) | Contributions to a privacy-conscious, AI-powered personal finance backend, including CI automation and test-environment improvements. | TypeScript, NestJS, PostgreSQL, Prisma |
-| [Engagement Detection](https://github.com/annelrashka/Engagement-detection) | A MobileViT-based image classifier for detecting student engagement, with preprocessing, training, and evaluation workflows. | Python, PyTorch, timm, scikit-learn |
-| [Cryptography Web App](https://github.com/annelrashka/assignment1Cryptograph) | A full-stack implementation of Vigenère, Extended Vigenère, Playfair, Product Cipher, and modified RC4 algorithms. | React, Express.js, Node.js |
-| [Investment Calculator](https://github.com/annelrashka/Investment_Calculator) | An interactive compound-investment projection tool with a [live demo](https://investment-calculator-chi.vercel.app/). | React, JavaScript, CSS |
-
-## Core technologies
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-</p>
-
-## 📊 Development metrics
+<br />
 
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-52%20hrs-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-54%20hrs%201%20min-blue?style=flat)
-
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-935.54%20thousand%20lines%20of%20code-blue?style=flat)
 
-**🐱 My GitHub Data** 
-
-> 📦 ? Used in GitHub's Storage 
- > 
-> 🏆 204 Contributions in the Year 2026
- > 
-> 🚫 Not Opted to Hire
- > 
-> 📜 13 Public Repositories 
- > 
-> 🔑 0 Private Repositories 
- > 
 **I'm an Early 🐤** 
 
 ```text
@@ -117,46 +61,11 @@ currently_focused_on:
 ```
 
 
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: Asia/Jakarta
-
-💬 Programming Languages: 
-JSON                     17 mins             ███████████████░░░░░░░░░░   60.22 % 
-TypeScript               8 mins              ███████░░░░░░░░░░░░░░░░░░   29.56 % 
-Image (png)              1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   05.21 % 
-CSS                      1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   03.86 % 
-Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.16 % 
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-⏱ AI Coding Time: 29 mins (100.0%)
-
-✍️ 952 lines written by AI, 0 lines written by hand (100.0% AI-written)
-
-🔤 510,090 Input Tokens, 80,124 Output Tokens
-
-💵 $1.98 Estimated AI Cost This Week
-
-🧠 2 AI Sessions, 2 AI Prompts
-
-Gemini                   994 lines           █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 1,532 characters per prompt
-🎯 One-Shot Prompter — average 1 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
-```
-
 
  Last Updated on 01/11/2026 05:57:00 UTC
 <!--END_SECTION:waka-->
 
-## ⏱️ All-time coding activity
+**All-time languages**
 
 <!--START_SECTION:waka-simple-->
 
@@ -173,10 +82,8 @@ Other         4 hrs 46 mins   ⣿⣿⣤⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀�
 
 <!--END_SECTION:waka-simple-->
 
-<p align="center">
-  <strong>Open to conversations about backend engineering, full-stack development, and reliable software systems.</strong>
-</p>
+</details>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=footer" alt="Footer" />
-</p>
+---
+
+Open to conversations about backend engineering, full-stack development and reliable software systems.
